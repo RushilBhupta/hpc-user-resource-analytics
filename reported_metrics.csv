@@ -1,0 +1,10 @@
+metric,value,context
+initial_log_rows,6123161,original notebook
+distinct_known_users,1125,original notebook initial data
+top_decile_job_share,0.9366,known-user valid-timestamp records
+job_count_gini,0.9450815061,known-user valid-timestamp records
+historical_roc_auc,0.8257,retrospective held-out user split
+historical_accuracy,0.8577,retrospective held-out user split
+majority_baseline,0.9003559,253 of 281 test users
+heavy_user_recall,0.3214286,9 of 28 test heavy users
+heavy_user_f1,0.3103448,9 true positives 21 false positives 19 false negatives

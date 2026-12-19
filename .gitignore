@@ -1,0 +1,11 @@
+data/
+outputs/
+*.csv
+!reported_metrics.csv
+*.csv.gz
+*.parquet
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
